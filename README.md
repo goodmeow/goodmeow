@@ -1,17 +1,35 @@
-### Hi, welcome to my Github
+### Hi, I'm Harun Al Rasyid (`goodmeow`) 👋
 
-![Profile views](https://komarev.com/ghpvc/?username=goodmeow&style=plastic&color=ff69b4)
+**IT Infrastructure & Systems Engineer** focused on Linux/Windows server administration, virtualization, enterprise networking, observability, and internal automation tooling.
+
+- 🌐 **Website & Notebook:** [goodmeow.my.id](https://goodmeow.my.id)
+- 🛠️ **Currently Building:** [`app_booking`](https://github.com/goodmeow/app_booking) — Meeting room booking system & wall-mounted Android tablet status display
+- 📍 **Location:** Jakarta, Indonesia
+- 🧬 **Background:** Former Android Custom ROM / AOSP Maintainer (`@aarunalr`) — Nusantara Project, AncientOS, DerpFest
 
 ---
-## current
 
-- Sysadmin/infra    -- Ubuntu Server, Docker, Zabbix, Hyper-V, Windows Server, Active Directory
-- Networking        -- OpenWrt, MikroTik, FortiGate, ZTNA
-- Automation        -- Jenkins, Bash Scripting
-- Cloud             -- Microsoft 365, Entra ID, SharePoint Online
-- Certs             -- Fortinet FCA · FortiGate 7.6 Operator · Cisco Networking Basics · AWS Cloud Practitioner · EF SET C1
+### Core Focus & Stack
 
-## previously
+| Domain | Technologies & Tools |
+| :--- | :--- |
+| **Systems & Virtualization** | Debian, Ubuntu, Windows Server, Hyper-V, Docker |
+| **Networking & Edge** | OpenWrt, FortiGate, Tailscale, Cloudflare, TCP/IP Diagnostics |
+| **Monitoring & Observability** | Zabbix (`zabbix-agent2` — PostgreSQL, MSSQL, MongoDB) |
+| **Automation & Web Tooling** | Self-hosted API Gateways, Shell/PowerShell Scripting, Internal Web Apps |
 
-- Web Development
-- Android Open Source Project (AOSP)
+---
+
+### Featured Projects & Writing
+
+- **[`goodmeow/app_booking`](https://github.com/goodmeow/app_booking)** — Web-based meeting room scheduling paired with real-time Android kiosk/tablet room indicators.
+- **[`goodmeow/landing`](https://github.com/goodmeow/landing)** — Personal landing page and entry point for `goodmeow.my.id`.
+- **[IT Ops Notebook](https://goodmeow.my.id)** — Field notes covering infrastructure monitoring, Linux administration, networking, and self-hosted setups.
+
+---
+
+### Connect
+
+[![Website](https://img.shields.io/badge/Web-goodmeow.my.id-111827?style=flat-square&logo=ghost&logoColor=white)](https://goodmeow.my.id)
+[![GitHub](https://img.shields.io/badge/GitHub-@goodmeow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/goodmeow)
+[![Handle](https://img.shields.io/badge/Handle-@aarunalr-374151?style=flat-square)](https://github.com/goodmeow)
