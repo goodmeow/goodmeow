@@ -2,7 +2,6 @@
 
 **IT Support Officer & Infrastructure Admin**, bringing nearly five years of prior experience as a **Data Analyst**. I work across enterprise networking, systems administration, Microsoft 365 security, observability, and internal automation.
 
-- 📍 **Location:** Jakarta Area, Indonesia
 - 🛠️ **Currently Building:** [`app_booking`](https://github.com/goodmeow/app_booking) — Kiosk-based meeting room booking app with a wall-mounted tablet status display
 - 🌐 **Website & Notebook:** [goodmeow.my.id](https://goodmeow.my.id)
 - 🧬 **Open Source Background:** Custom Android ROM / AOSP builds (`2018–2022`) — Nusantara Project, AncientOS, DerpFest (`@aarunalr`)
