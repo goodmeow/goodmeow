@@ -14,6 +14,7 @@
 - **Systems & Virtualization:** Linux & Windows Server administration, internal DNS, hypervisor management
 - **Monitoring:** Zabbix deployment with availability-based SLA metrics
 - **Microsoft 365 & Security:** License auditing, email compromise incident response, MFA adoption
+- **Cloud & Edge:** Edge computing, cloud server operations, and remote access with Tailscale, Twingate, and Cloudflare Tunnel
 - **Migration & Automation:** Google Workspace to SharePoint Online migration via Rclone, PowerShell asset auditing
 - **Documentation:** Network design diagrams/documents, SOPs, and end-user manuals
 
@@ -27,7 +28,7 @@
 | **Systems & Virtualization** | Ubuntu, Debian, Windows Server, Hyper-V, Proxmox VE, Docker |
 | **Remote Access & Edge** | Tailscale, Twingate, Cloudflare Tunnel |
 | **Services & Monitoring** | Zabbix, BIND9, Windows DNS, AdGuard Home, Frigate NVR |
-| **Cloud & Productivity** | AWS, Oracle Cloud, Microsoft 365, SharePoint Online |
+| **Cloud & Productivity** | AWS, Huawei Cloud, Oracle Cloud, Edge Computing, Cloud Server Operations, Microsoft 365, SharePoint Online |
 | **Scripting & Automation** | Shell, PowerShell, Batch |
 
 ---
@@ -40,10 +41,14 @@ Proxmox-based lab fronted by an OpenWrt router with split DNS, Tailscale mesh ne
 
 ### Certifications
 
+- **Cisco Networking Devices and Initial Configuration** *(Dec 2026)*
+- **Fortinet Certified Associate (FCA / NSE 3) in Cybersecurity** *(valid through July 2027)*
+- **FortiGate 7.6 Operator** *(2025)*
 - **AWS Certified Cloud Practitioner** *(valid through July 2028)*
-- **FortiGate 7.6 Operator** & **Fortinet NSE 3**
-- **AWS re/Start Graduate**
-- **Cisco Networking Basics**
+- **Cisco Networking Basics** *(2025)*
+- **AWS re/Start Graduate** *(2022)*
+- **Google Business Intelligence Professional Certificate** *(2024)*
+- **SCRUM Fundamentals** *(2022)*
 - **EF SET English Certificate** *(C1 Advanced)*
 
 ---
